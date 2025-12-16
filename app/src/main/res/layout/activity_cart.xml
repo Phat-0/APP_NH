@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ====== TIÊU ĐỀ ====== -->
+    <TextView
+        android:id="@+id/txtCartTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kiểm tra lại đơn của bạn"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- ====== KHUNG DANH SÁCH (kart container) ====== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="12dp"
+        android:layout_marginTop="4dp"
+        android:clipToPadding="false">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerCart"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </LinearLayout>
+
+    <!-- ====== TỔNG TIỀN ====== -->
+    <TextView
+        android:id="@+id/txtCartTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tổng: 0 đ"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 🔔 LƯU Ý HUỶ ĐƠN -->
+    <TextView
+        android:id="@+id/txtCancelRule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠ Lưu ý: Sau khi gửi đơn, bạn chỉ có thể hoàn lại trong vòng 5 phút."
+        android:textSize="15sp"
+        android:textColor="#D32F2F"
+        android:padding="6dp"
+        android:layout_marginBottom="6dp"
+        android:background="#FFF5F5"
+        android:elevation="2dp" />
+
+    <!-- ====== GHI CHÚ ====== -->
+    <EditText
+        android:id="@+id/edtGhiChu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ghi chú cho đơn hàng..."
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:layout_marginBottom="12dp"
+        android:textSize="14sp" />
+
+    <!-- ====== NÚT GỬI ====== -->
+    <Button
+        android:id="@+id/btnSendOrder"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Gửi đơn"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:background="#2196F3"
+        android:textColor="#FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:elevation="3dp" />
+
+</LinearLayout>

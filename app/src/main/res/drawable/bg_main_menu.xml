@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Nền chính màu xám rất nhạt -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#F3F4F6" />
+        </shape>
+    </item>
+
+    <!-- Dải màu nhạt ở trên (giống header) -->
+    <item android:top="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#FFEEF7FF"
+                android:endColor="#FFE3F2FD"
+                android:angle="90" />
+        </shape>
+    </item>
+
+</layer-list>

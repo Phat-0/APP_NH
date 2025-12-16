@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF2F5">
+
+    <!-- CARD CHÍNH -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:background="@android:color/white"
+        android:elevation="6dp"
+        android:layout_margin="12dp"
+        android:clipToOutline="true">
+
+        <!-- TIÊU ĐỀ -->
+        <TextView
+            android:id="@+id/txtTitleConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thiết lập bàn"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#1E293B"
+            android:paddingBottom="10dp" />
+
+        <!-- MÔ TẢ PHỤ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nhập số bàn cho thiết bị và mã PIN ."
+            android:textSize="14sp"
+            android:gravity="center"
+            android:textColor="#64748B"
+            android:paddingBottom="18dp" />
+
+        <!-- LABEL SỐ BÀN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Số bàn"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:paddingBottom="6dp" />
+
+        <!-- INPUT SỐ BÀN -->
+        <EditText
+            android:id="@+id/edtSoBan"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:hint="Ví dụ: 1, 2, 10..."
+            android:background="@drawable/edit_background"
+            android:inputType="number"
+            android:textSize="16sp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- LABEL PIN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mã PIN"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:paddingBottom="6dp" />
+
+        <!-- INPUT PIN -->
+        <EditText
+            android:id="@+id/edtPin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:background="@drawable/edit_background"
+            android:hint="Nhập mã PIN"
+            android:inputType="numberPassword"
+            android:textSize="16sp"
+            android:layout_marginBottom="26dp" />
+
+        <!-- BUTTON LƯU -->
+        <Button
+            android:id="@+id/btnSaveConfig"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="LƯU CẤU HÌNH"
+            android:textAllCaps="true"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:background="#2563EB" />
+    </LinearLayout>
+
+</LinearLayout>

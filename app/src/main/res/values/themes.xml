@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ Theme chính dùng cho AppCompatActivity -->
+    <style name="Theme.DA" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Màu chủ đạo, bạn thích thì đổi -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Nếu muốn status bar icon tối/sáng tuỳ ý: -->
+        <!-- <item name="android:windowLightStatusBar">true</item> -->
+    </style>
+
+</resources>
